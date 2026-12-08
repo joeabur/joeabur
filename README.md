@@ -25,6 +25,6 @@ My experience spans **Security Operations, Threat Detection, Incident Response, 
 
 💼 LinkedIn: linkedin.com/in/joseph-mark-ochieng
 
-🌍 Location: Nairobi, Kenya
+🌍 Location: Nairobi, Kenya.
 
 
